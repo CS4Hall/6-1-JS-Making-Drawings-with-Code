@@ -20,4 +20,4 @@ Now draw a third circle, for the head of your snowperson, using another `ellipse
 Make sure that your third circle is a little smaller than the middle circle, and that it sits on top of the middle circle, because that's what heads do. 
 <br>
 ### Step #4 - Play! <br>
-Add other elements to your snowmperson scene.
+Add other elements to your snowmperson scene.<br>
